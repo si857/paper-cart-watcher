@@ -1,4 +1,0 @@
-streamlit
-edge-tts
-google-genai
-pillow
